@@ -1,0 +1,12 @@
+<resources>
+    <color name="primary">#4F46E5</color>
+    <color name="primary_dark">#3730A3</color>
+    <color name="primary_light">#EEF2FF</color>
+    <color name="bg_screen">#F8FAFC</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="trace_bg">#0F172A</color>
+    <color name="trace_text">#A5F3FC</color>
+    <color name="border">#E2E8F0</color>
+</resources>

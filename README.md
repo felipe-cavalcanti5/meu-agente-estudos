@@ -71,3 +71,20 @@ python3 main.py
 ```
 
 Também funciona com endpoints compatíveis de **Gemini** ou **Ollama local** (ex: `http://localhost:11434/v1`).
+
+## App Android (`android_app/`) + API Python (`api_server.py`)
+
+O projeto também inclui um **app Android nativo em Kotlin** ([`android_app/`](android_app/)) com interface mobile de chat, atalhos para **Skills/Tools**, visualização de **Memória** e painel **`TRACE`** em tempo real.
+
+- **Modo Offline (padrão):** já funciona sozinho no tablet/celular sem servidor (salva anotações localmente via `SharedPreferences`).
+- **Modo API Remota (opcional):** rode a API Python no seu PC e informe o IP no botão **API** do app:
+
+```bash
+python3 api_server.py
+# Depois informe no app algo como: http://192.168.0.10:8000
+```
+
+Para abrir/compilar o app no seu PC:
+1. Abra a pasta `android_app/` no **Android Studio** (ou rode `gradle assembleDebug`).
+2. O APK de depuração é gerado em `android_app/app/build/outputs/apk/debug/app-debug.apk`.
+
